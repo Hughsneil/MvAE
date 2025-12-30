@@ -5,10 +5,10 @@ from torch.utils.data import DataLoader, TensorDataset
 from sklearn.cluster import KMeans
 from sklearn.metrics import davies_bouldin_score, adjusted_rand_score, normalized_mutual_info_score
 from itertools import product
-from scASprofiler.utils import set_seed
-from scASprofiler.data import load_and_preprocess_multi_view
-from scASprofiler.models import ImprovedMultiViewAutoencoder
-from scASprofiler.train import train_model_self_attention
+from MvAE.utils import set_seed
+from MvAE.data import load_and_preprocess_multi_view
+from MvAE.models import ImprovedMultiViewAutoencoder
+from MvAE.train import train_model_self_attention
 
 # Data path
 expr_path = '/home/lzf/lzfwork/base_dataset/Rworkspace/test/romanov/gene-counts.csv'

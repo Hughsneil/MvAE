@@ -1,10 +1,10 @@
 import torch
 import pandas as pd
 from torch.utils.data import DataLoader, TensorDataset
-from scASprofiler.utils import set_seed
-from scASprofiler.data import load_and_preprocess_single_view
-from scASprofiler.models import SingleViewAutoencoder
-from scASprofiler.train import train_single_view_model
+from MvAE.utils import set_seed
+from MvAE.data import load_and_preprocess_single_view
+from MvAE.models import SingleViewAutoencoder
+from MvAE.train import train_single_view_model
 
 # data path
 expr_path = '/home/lzf/lzfwork/base_dataset/Rworkspace/test/romanov/gene-counts.csv'

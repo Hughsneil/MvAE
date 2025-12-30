@@ -7,6 +7,6 @@ setup(
     install_requires=[
         "torch>=2.0", "pandas>=2.0", "numpy>=1.24", "scikit-learn>=1.2"
     ],
-    author="Your Name",
+    author="threewater-dot",
     description="Single-cell data analysis with multi-view autoencoder"
 )
