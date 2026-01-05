@@ -5,4 +5,20 @@ we introduce a novel data augmentation framework—Multi-view Autoencoder of gen
 
 
 <img width="3107" height="2152" alt="未命名绘图 drawio" src="https://github.com/user-attachments/assets/d0c4c456-3ee7-40ec-aa61-30aec0669472" />
-<img width="3107" height="2152" alt="未命名绘图 drawio" src="https://github.com/user-attachments/assets/d15b12b8-ca38-4b65-a699-56d7ad123f8d" />
+2. Installation
+2.1 Dependencies
+Most dependencies can be installed through CRAN. Some may need to be installed manually through BioConductor (https://bioconductor.org/).
+
+Install BiocManager and Bioconductor dependency packages
+
+install.packages("BiocManager")
+install.packages("devtools")
+BiocManager::install(c('mclust', 'philentropy', 'plot3D', 'reticulate', 'plyr', 'dplyr', 'ggplot2',"limma","statmod"))
+2.2 Install
+Install the package from GitHub.
+
+library("devtools")
+devtools::install_github("lhshuang/CellEnergy")
+Load the package
+
+library("CellEnergy")
