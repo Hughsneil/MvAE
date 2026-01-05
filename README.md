@@ -18,7 +18,7 @@ BiocManager::install(c('mclust', 'philentropy', 'plot3D', 'reticulate', 'plyr', 
 Install the package from GitHub.
 
 library("devtools")
-devtools::install_github("lhshuang/CellEnergy")
+devtools::install_github("threewater-dot/MvAE")
 Load the package
 
 library("CellEnergy")
