@@ -9,13 +9,20 @@ we introduce a novel data augmentation framework—Multi-view Autoencoder of gen
 
 2.1 Dependencies
 Most dependencies can be installed through CRAN. Some may need to be installed manually through BioConductor (https://bioconductor.org/).
+
 Install BiocManager and Bioconductor dependency packages
+
 install.packages("BiocManager")
+
 install.packages("devtools")
+
 BiocManager::install(c('mclust', 'philentropy', 'plot3D', 'reticulate', 'plyr', 'dplyr', 'ggplot2',"limma","statmod"))
+
 2.2 Install
 Install the package from GitHub.
+
 library("devtools")
+
 devtools::install_github("threewater-dot/MvAE")
-Load the package
-library("CellEnergy")
+
+
