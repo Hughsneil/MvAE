@@ -7,7 +7,7 @@ we introduce a novel data augmentation framework—Multi-view Autoencoder of gen
 <img width="3107" height="2152" alt="未命名绘图 drawio" src="https://github.com/user-attachments/assets/d0c4c456-3ee7-40ec-aa61-30aec0669472" />
 2. Installation
 
-# # Requirements
+# Requirements
 
 python>=3.8
 
