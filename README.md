@@ -20,19 +20,19 @@ scikit-learn>=1.2.0
 torch>=2.0.0  
 
 torchvision>=0.15.0  
-#  Create the environment and install dependencies
-'''
+Create the environment and install dependencies
+```
 conda create -n mvae_env python=3.8
 conda activate mvae_env
-'''
-# Install PyTorch (choose the CUDA version according to the GPU; if there is no GPU, use the CPU version)
-'''
+```
+Install PyTorch (choose the CUDA version according to the GPU; if there is no GPU, use the CPU version)
+```
 conda install pytorch torchvision torchaudio pytorch-cuda=11.8 -c pytorch -c nvidia
-'''
-# Install other dependencies
-'''
+```
+Install other dependencies
+```
 pip install numpy pandas scikit-learn matplotlib pillow
-'''
+```
 
 
 
