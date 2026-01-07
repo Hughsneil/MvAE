@@ -8,8 +8,6 @@ we introduce a novel data augmentation framework—Multi-view Autoencoder of gen
 2. Installation
 
 2.1 Dependencies
-Windows 10+/Linux/Ubuntu 18.04+
-Python version：3.7-3.9
 
 python>=3.8
 
@@ -22,7 +20,7 @@ scikit-learn>=1.2.0
 torch>=2.0.0  
 
 torchvision>=0.15.0  
-# # Create the environment and install dependencies
+#  Create the environment and install dependencies
 '''
 conda create -n mvae_env python=3.8
 conda activate mvae_env
